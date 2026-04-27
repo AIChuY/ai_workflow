@@ -17,6 +17,8 @@ This skill also maintains the packet ledger created by `task-packet-planning`. E
 
 **Core principle:** Implementation, specification compliance, code quality, and state writeback should be checked separately and completed deliberately.
 
+Packet documents and the packet index remain the place where execution status, spec-review findings, and quality-review findings live during the effort. Finishing later decides whether typed packet artifacts should be extracted from or deleted; this skill does not perform that closeout.
+
 ## When to Use
 
 Use this when:
@@ -141,5 +143,5 @@ Do not assume any automatic delegation tool exists.
 Useful companions:
 - `writing-plans` for plan creation
 - `task-packet-planning` for turning a full plan into worker-sized packets
-- `finishing-a-development-branch` after all packets are complete
+- `finishing-a-development-branch` after all packets are complete, to verify the work and close out typed packet artifacts
 - `requesting-code-review` if you want a full review package after a milestone

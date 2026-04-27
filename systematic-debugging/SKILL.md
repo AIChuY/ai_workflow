@@ -176,7 +176,6 @@ You MUST complete each phase before proceeding to the next.
    - Automated test if possible
    - One-off test script if no framework
    - MUST have before fixing
-   - Use `test-driven-development` if you need a stricter TDD loop
 
 2. **Implement Single Fix**
    - Address the root cause identified
@@ -284,8 +283,8 @@ These techniques are part of systematic debugging and available in this director
 - **`condition-based-waiting.md`** - Replace arbitrary timeouts with condition polling
 
 **Related skills:**
-- **test-driven-development** - For creating a failing test case (Phase 4, Step 1)
-- **verification-before-completion** - Verify the fix worked before claiming success
+- **ssh-upload-test** - Reproduce or validate the issue on a remote machine when the failing environment is not available locally
+- **requesting-code-review** - Get a second set of eyes once the root cause and proposed fix are clear
 
 ## Real-World Impact
 

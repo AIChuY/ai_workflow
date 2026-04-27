@@ -11,7 +11,9 @@ Turn a full implementation plan into worker-sized execution packets.
 
 The controller reads the whole plan once, analyzes dependencies, and produces focused packets plus recommended execution waves. Workers should receive one packet at a time, not the full plan.
 
-The packet directory is also the persistent execution ledger for the work. It should be possible to understand what is ready, what is blocked, what was completed, and why by reading the packet directory alone.
+The packet directory is also the execution ledger for the current effort. It should be possible to understand what is ready, what is blocked, what was completed, and why by reading the packet directory alone.
+
+Packet documents and the packet index are process artifacts. They exist to drive execution and review during the effort, and finishing decides later whether any durable information should be extracted before those packet artifacts are deleted.
 
 **Core principle:** full context belongs with the controller; execution context belongs with the packet; execution state belongs in the packet directory.
 
@@ -81,10 +83,14 @@ The index lives in the packet directory's main `README.md` and acts as the colle
 - result summary
 - the file path for each packet document
 
+The packet index participates in typed artifact closeout as `Document type: packet_index`, alongside the packet documents it tracks.
+
 Use this structure:
 
 ````markdown
 # Packet Index: [feature name]
+
+Document type: packet_index
 
 **Source plan:** `docs/plans/...`
 
@@ -121,6 +127,8 @@ Use this structure:
 
 ````markdown
 # Packet P01: [short title]
+
+Document type: execution_packet
 
 **Source plan:** `docs/plans/...`
 **Goal:** [one sentence]

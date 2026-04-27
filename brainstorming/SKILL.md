@@ -34,7 +34,7 @@ Work through these in order:
    - Break it into sections sized to the complexity
    - Confirm each section before moving on
 6. **Propose writing the design down**
-   - Suggest a default path such as `docs/specs/YYYY-MM-DD-<topic>-design.md`
+   - Suggest a default path such as `docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`
    - Let the user confirm that path, override it, or decline a written artifact
 7. **Review the written design** (if one is created)
    - Use `spec-document-reviewer-prompt.md` as a self-review or human review checklist
@@ -128,13 +128,15 @@ The terminal state is choosing the next step deliberately. Do not assume the wor
 
 Always propose writing the validated design down before moving on. Suggest a default path such as:
 
-`docs/specs/YYYY-MM-DD-<topic>-design.md`
+`docs/superpowers/specs/YYYY-MM-DD-<topic>-design.md`
 
 User preferences override that default. Ask whether they want it written there, written somewhere else, or kept as an approved conversational design only.
 
 If they want a written artifact:
 - write the design note or spec
+- add `Document type: source_design` near the top of the written document
 - keep it concrete enough to guide planning or implementation
+- do not assume the design doc will be kept permanently; finishing decides whether to keep it, extract from it, or delete it
 - prefer a durable artifact when the work is large enough that memory alone is risky
 
 ### Design Review

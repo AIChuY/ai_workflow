@@ -210,7 +210,7 @@ Stop when the maintainer can safely start work. The onboarding pass is complete 
 
 This skill ends with understanding artifacts. For next steps:
 
+- use `brainstorming` when the user has a rough change idea that still needs a design
 - use `writing-plans` when the user wants a change plan
 - use `systematic-debugging` when the user has a concrete bug
-- use `test-driven-development` when implementation starts
 - use `requesting-code-review` after work is complete

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SSH Upload Test"
+  short_description: "Upload local code over SSH and run remote tests."
+  default_prompt: "Use $ssh-upload-test to upload this workspace to a server and run the requested remote test command."

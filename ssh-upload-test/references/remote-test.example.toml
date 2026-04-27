@@ -1,0 +1,49 @@
+# Copy this file to remote-test.local.toml (or .codex/remote-test.local.toml)
+# and replace the placeholder values with your real remote settings.
+#
+# Keep machine-specific or sensitive values in a local config file that is not
+# committed to version control.
+
+[ssh]
+host = "gpu-box"
+user = "ubuntu"
+port = 22
+identity = "~/.ssh/id_ed25519"
+options = ["StrictHostKeyChecking=accept-new"]
+
+[remote]
+project_dir = "~/projects/dien"
+python = "python2.7"
+
+[remote.environment]
+kind = "conda"
+name = "dien"
+init_command = "source ~/miniconda3/etc/profile.d/conda.sh"
+
+[remote.temp]
+dir = "~/.codex-remote-test"
+cleanup = "on-success"
+
+[validation]
+mode = "auto"
+default_model = "DIEN"
+exclude = [
+  ".git",
+  ".venv",
+  "remote-test-artifacts",
+  "remote-test.local.toml",
+  ".codex/remote-test.local.toml",
+  ".env",
+  ".env.*",
+  "*.pem",
+  "*.key",
+  ".ssh",
+  ".ssh/*",
+  ".aws",
+  ".aws/*",
+  ".pypirc",
+  "data.tar.gz",
+  "data1.tar.gz",
+  "data2.tar.gz",
+]
+pullback = [".codex-remote-command.log", ".codex-exit-code", ".codex-run-dir"]

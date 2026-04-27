@@ -15,6 +15,8 @@ Treat the plan as the source document for the whole implementation effort, not a
 
 When packetization is needed, treat the packet directory as the future execution ledger. The plan remains the full map; the packet directory carries execution state.
 
+Implementation plans are execution artifacts. Keep them complete and useful during the effort, but do not assume they belong in the final permanent repository history after finishing.
+
 **Announce at start:** "I'm using the writing-plans skill to create the implementation plan before touching code."
 
 **Save plans to:** `docs/plans/YYYY-MM-DD-<feature-name>.md`
@@ -56,6 +58,8 @@ Every plan should start with a header like this unless the user requested a diff
 
 ```markdown
 # [Feature Name] Implementation Plan
+
+Document type: implementation_plan
 
 **Goal:** [one sentence describing what this builds]
 
@@ -139,6 +143,7 @@ Keep these separate:
 - **Packet directory** - the persistent ledger that tracks packet readiness, progress, review outcomes, and completion state
 
 Do not try to make the plan itself double as the worker packet. The plan should stay complete even when it is too large for one session. Packetization happens later.
+Finishing may later extract durable information from the plan, but the plan itself is not a default `keep` artifact.
 
 ## Self-Review
 

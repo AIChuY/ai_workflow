@@ -11,6 +11,8 @@ Git worktrees create isolated workspaces that share one repository history while
 
 **Core principle:** use worktrees when isolation reduces confusion. Do not create them by default when a simple branch is enough.
 
+If the work started with explicit design or planning, let that design work settle first. Use a worktree when isolation will help the approved implementation effort, not as a default prerequisite for brainstorming.
+
 ## When to Use
 
 Good reasons to use a worktree:
@@ -40,6 +42,8 @@ Why this matters:
 - otherwise worktree contents can pollute git status
 
 ## Suggested Creation Steps
+
+If isolation is chosen, create the worktree before the first repository-resident implementation artifact or code change in that isolated line of work. Repository-resident implementation artifacts include formal design documents that are meant to move forward with implementation, not just code files.
 
 1. Choose the target directory
 2. Confirm the branch name
